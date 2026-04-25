@@ -1,0 +1,44 @@
+
+.h1main{
+     background: #5c89cc;
+    color: white;
+    text-align: center;
+    
+
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+    background: rgb(242, 238, 216);
+}
+
+
+
+div{
+    background: #fdfdfd;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input{
+    width: 70%;
+    padding: 10px;
+}
+
+button{
+    padding: 10p;
+    cursor: pointer;
+    margin: 10px;
+}
+ul{
+
+}
+
